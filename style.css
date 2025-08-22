@@ -1,0 +1,7 @@
+/* google font  */
+.manrope-font {
+  font-family: "Manrope", sans-serif;
+}
+
+/* tailwind config  */
+@import "tailwindcss";
